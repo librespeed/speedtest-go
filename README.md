@@ -71,7 +71,7 @@ An example of docker compose descriptor:
 ```
 services:
   speedtest:
-    image: ghcr.io/librespeed/speedtest-go:latest
+    image: ghcr.io/librespeed/speedtest-go:master
     restart: unless-stopped
     volumes:
       # provide your customized settings, e.g. to specify assets_path="assets" for custom server-list.json
